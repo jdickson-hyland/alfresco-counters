@@ -4,7 +4,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.alfresco</groupId>
   <artifactId>counters-service</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
+  <version>1.0.0</version>
   <name>Counters Service</name>
   <description>Alfresco Counter Tool - a cluster-safe auto-increment counter system for Alfresco Content Services, offering named counters with format templates, a REST API, a rule action, and a Share admin console. This All-In-One (AIO) parent aggregates the platform, Share, Docker, and integration-test modules.</description>
   
