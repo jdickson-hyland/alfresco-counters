@@ -1,7 +1,7 @@
-package com.hyland.alfresco.counters.countertool.service;
+package org.alfresco.counters.countertool.service;
 
-import com.hyland.alfresco.counters.countertool.model.CounterDefinition;
-import com.hyland.alfresco.counters.countertool.model.CounterModel;
+import org.alfresco.counters.countertool.model.CounterDefinition;
+import org.alfresco.counters.countertool.model.CounterModel;
 import org.alfresco.error.AlfrescoRuntimeException;
 import org.alfresco.model.ContentModel;
 import org.alfresco.repo.security.authentication.AuthenticationUtil;

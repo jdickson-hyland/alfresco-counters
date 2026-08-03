@@ -1,7 +1,7 @@
-package com.hyland.alfresco.counters.countertool.webscript;
+package org.alfresco.counters.countertool.webscript;
 
-import com.hyland.alfresco.counters.countertool.service.CounterNotFoundException;
-import com.hyland.alfresco.counters.countertool.service.CounterService;
+import org.alfresco.counters.countertool.service.CounterNotFoundException;
+import org.alfresco.counters.countertool.service.CounterService;
 import org.junit.Before;
 import org.junit.Test;
 import org.springframework.extensions.webscripts.Match;
@@ -19,7 +19,7 @@ import static org.mockito.Mockito.when;
 public class CounterDeleteWebScriptTest extends BaseCounterWebScriptTest {
 
     private static final String DESCRIPTOR =
-        "alfresco/extension/templates/webscripts/hyland/counters/counter.delete.desc.xml";
+        "alfresco/extension/templates/webscripts/alfresco/counters/counter.delete.desc.xml";
 
     private CounterDeleteWebScript webScript;
     private CounterService counterService;
@@ -32,7 +32,7 @@ public class CounterDeleteWebScriptTest extends BaseCounterWebScriptTest {
     }
 
     private void mockNameVar(String name) {
-        Match match = new Match("/hyland/counters/{name}", Collections.singletonMap("name", name), "/hyland/counters/" + name);
+        Match match = new Match("/alfresco/counters/{name}", Collections.singletonMap("name", name), "/alfresco/counters/" + name);
         when(req.getServiceMatch()).thenReturn(match);
     }
 

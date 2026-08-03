@@ -1,4 +1,4 @@
-package com.hyland.alfresco.counters.countertool.model;
+package org.alfresco.counters.countertool.model;
 
 import org.json.JSONObject;
 

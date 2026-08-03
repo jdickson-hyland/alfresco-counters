@@ -55,3 +55,8 @@ rebel-remote.xml
 # Docker environment files
 .env
 *.env
+
+# Claude Code
+.claude/settings.local.json
+CLAUDE.md
+CLAUDE.local.md

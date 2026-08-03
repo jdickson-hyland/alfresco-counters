@@ -1,24 +1,24 @@
 <style>
-    #hyland-counter-admin table { border-collapse: collapse; width: 100%; margin-top: 16px; }
-    #hyland-counter-admin th, #hyland-counter-admin td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
-    #hyland-counter-admin th { background: #f0f0f0; }
-    #hyland-counter-admin .btn { padding: 4px 10px; cursor: pointer; margin-right: 4px; border-radius: 3px; border: none; }
-    #hyland-counter-admin .btn-danger  { background: #d9534f; color: #fff; }
-    #hyland-counter-admin .btn-primary { background: #337ab7; color: #fff; }
-    #hyland-counter-admin #createForm { margin-top: 20px; padding: 16px; border: 1px solid #ccc; background: #fafafa; max-width: 560px; }
-    #hyland-counter-admin #createForm label { display: inline-block; width: 140px; }
-    #hyland-counter-admin #createForm input { width: 200px; margin-bottom: 6px; padding: 4px; }
-    #hyland-counter-admin .msg-error   { color: #d9534f; margin-top: 8px; }
-    #hyland-counter-admin .msg-success { color: #5cb85c; margin-top: 8px; }
-    #hyland-counter-admin .help-icon { display: inline-block; width: 16px; height: 16px; line-height: 16px; border-radius: 50%; background: #888; color: #fff; font-size: 11px; font-weight: bold; text-align: center; cursor: default; margin-left: 4px; vertical-align: middle; }
-    #hyland-counter-admin .tooltip-box { display: none; position: absolute; z-index: 100; background: #333; color: #fff; font-size: 12px; padding: 8px 10px; border-radius: 4px; max-width: 280px; line-height: 1.5; white-space: pre-line; }
-    #hyland-counter-admin .tooltip-box.visible { display: block; }
-    #hyland-counter-admin .tooltip-box table { border: none; margin: 0; width: auto; }
-    #hyland-counter-admin .tooltip-box th, #hyland-counter-admin .tooltip-box td { border: none; padding: 1px 6px 1px 0; background: transparent; color: #fff; font-size: 12px; }
-    #hyland-counter-admin .tooltip-box th { font-weight: bold; }
+    #alfresco-counter-admin table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+    #alfresco-counter-admin th, #alfresco-counter-admin td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
+    #alfresco-counter-admin th { background: #f0f0f0; }
+    #alfresco-counter-admin .btn { padding: 4px 10px; cursor: pointer; margin-right: 4px; border-radius: 3px; border: none; }
+    #alfresco-counter-admin .btn-danger  { background: #d9534f; color: #fff; }
+    #alfresco-counter-admin .btn-primary { background: #337ab7; color: #fff; }
+    #alfresco-counter-admin #createForm { margin-top: 20px; padding: 16px; border: 1px solid #ccc; background: #fafafa; max-width: 560px; }
+    #alfresco-counter-admin #createForm label { display: inline-block; width: 140px; }
+    #alfresco-counter-admin #createForm input { width: 200px; margin-bottom: 6px; padding: 4px; }
+    #alfresco-counter-admin .msg-error   { color: #d9534f; margin-top: 8px; }
+    #alfresco-counter-admin .msg-success { color: #5cb85c; margin-top: 8px; }
+    #alfresco-counter-admin .help-icon { display: inline-block; width: 16px; height: 16px; line-height: 16px; border-radius: 50%; background: #888; color: #fff; font-size: 11px; font-weight: bold; text-align: center; cursor: default; margin-left: 4px; vertical-align: middle; }
+    #alfresco-counter-admin .tooltip-box { display: none; position: absolute; z-index: 100; background: #333; color: #fff; font-size: 12px; padding: 8px 10px; border-radius: 4px; max-width: 280px; line-height: 1.5; white-space: pre-line; }
+    #alfresco-counter-admin .tooltip-box.visible { display: block; }
+    #alfresco-counter-admin .tooltip-box table { border: none; margin: 0; width: auto; }
+    #alfresco-counter-admin .tooltip-box th, #alfresco-counter-admin .tooltip-box td { border: none; padding: 1px 6px 1px 0; background: transparent; color: #fff; font-size: 12px; }
+    #alfresco-counter-admin .tooltip-box th { font-weight: bold; }
 </style>
 
-<div id="hyland-counter-admin">
+<div id="alfresco-counter-admin">
 
     <h2>Counter Admin</h2>
 
@@ -48,7 +48,7 @@
                 <td>${c.increment?c}</td>
                 <td>${c.padding?c}</td>
                 <td>
-                    <button class="btn btn-danger" onclick="hylandCounterAdmin.deleteCounter('${c.name?js_string}')">Delete</button>
+                    <button class="btn btn-danger" onclick="alfrescoCounterAdmin.deleteCounter('${c.name?js_string}')">Delete</button>
                 </td>
             </tr>
 </#list>
@@ -62,8 +62,8 @@
             <label>Format Template:</label>
             <input type="text" id="f-template" placeholder="INV-{YYYY}{MM}-{value}"/>
             <span class="help-icon"
-                  onmouseenter="hylandCounterAdmin.showTooltip(this)"
-                  onmouseleave="hylandCounterAdmin.hideTooltip()">?</span>
+                  onmouseenter="alfrescoCounterAdmin.showTooltip(this)"
+                  onmouseleave="alfrescoCounterAdmin.hideTooltip()">?</span>
             <div id="template-tooltip" class="tooltip-box">
                 <table>
                     <tr><th>Token</th><th>Replaced with</th></tr>
@@ -83,14 +83,14 @@
         <div><label>Increment:</label><input type="number" id="f-increment" value="1"/></div>
         <div><label>Padding:</label><input type="number" id="f-padding" value="0" min="0"/></div>
         <br/>
-        <button class="btn btn-primary" onclick="hylandCounterAdmin.createCounter()">Create</button>
+        <button class="btn btn-primary" onclick="alfrescoCounterAdmin.createCounter()">Create</button>
     </div>
 
 </div>
 
 <script>
 (function() {
-    var proxy = Alfresco.constants.PROXY_URI + "hyland/counters";
+    var proxy = Alfresco.constants.PROXY_URI + "alfresco/counters";
 
     function showMessage(msg, isError) {
         var el = document.getElementById("counter-message");
@@ -99,7 +99,7 @@
         setTimeout(function() { el.textContent = ""; }, 4000);
     }
 
-    window.hylandCounterAdmin = {
+    window.alfrescoCounterAdmin = {
         createCounter: function() {
             var payload = {
                 name:           document.getElementById("f-name").value.trim(),

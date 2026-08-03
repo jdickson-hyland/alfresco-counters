@@ -1,5 +1,5 @@
 var connector = remote.connect("alfresco");
-var result = connector.get("/hyland/counters");
+var result = connector.get("/alfresco/counters");
 
 if (result.status.code == 200) {
     var data = JSON.parse(result);

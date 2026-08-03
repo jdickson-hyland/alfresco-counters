@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <model name="cntr:counterModel" xmlns="http://www.alfresco.org/model/dictionary/1.0">
 
-    <description>Hyland Counter Tool Content Model</description>
-    <author>Hyland</author>
+    <description>Alfresco Counter Tool Content Model</description>
+    <author>Alfresco</author>
     <version>1.0</version>
 
     <imports>
@@ -12,7 +12,7 @@
     </imports>
 
     <namespaces>
-        <namespace uri="http://www.hyland.com/model/counter/1.0" prefix="cntr"/>
+        <namespace uri="http://www.alfresco.org/model/counter/1.0" prefix="cntr"/>
     </namespaces>
 
     <types>

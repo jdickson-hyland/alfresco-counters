@@ -1,6 +1,6 @@
-package com.hyland.alfresco.counters.countertool.service;
+package org.alfresco.counters.countertool.service;
 
-import com.hyland.alfresco.counters.countertool.model.CounterDefinition;
+import org.alfresco.counters.countertool.model.CounterDefinition;
 
 import java.util.List;
 

@@ -1,6 +1,6 @@
-package com.hyland.alfresco.counters.countertool.webscript;
+package org.alfresco.counters.countertool.webscript;
 
-import com.hyland.alfresco.counters.countertool.model.CounterDefinition;
+import org.alfresco.counters.countertool.model.CounterDefinition;
 import org.junit.Before;
 import org.springframework.extensions.webscripts.WebScriptRequest;
 import org.springframework.extensions.webscripts.WebScriptResponse;

@@ -1,5 +1,5 @@
-<!-- Share configuration for the alfresco-counters-share module.
-     Loaded via webframework.configsource bean override in alfresco-counters-share-slingshot-application-context.xml -->
+<!-- Share configuration for the counters-service-share module.
+     Loaded via webframework.configsource bean override in counters-service-share-slingshot-application-context.xml -->
 <alfresco-config>
 
     <!-- Add Counter Admin to Admin Tools navigation -->
@@ -8,7 +8,7 @@
             <tool id="counter-admin"
                   label="Counter Admin"
                   description="Manage auto-increment counters"
-                  url="/page/hdp/ws/hyland/counter-admin"/>
+                  url="/page/hdp/ws/alfresco/counter-admin"/>
         </tools>
     </config>
     <!--================================================================================================================

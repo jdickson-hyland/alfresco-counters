@@ -2,9 +2,9 @@
 <webscript>
     <shortname>Get Counter</shortname>
     <description>Returns configuration for a single named counter</description>
-    <url>/hyland/counters/{name}</url>
+    <url>/alfresco/counters/{name}</url>
     <format default="json">extension</format>
     <authentication>admin</authentication>
     <transaction>required</transaction>
-    <family>Hyland Counter Tool</family>
+    <family>Alfresco Counter Tool</family>
 </webscript>

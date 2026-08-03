@@ -1,4 +1,4 @@
-package com.hyland.alfresco.counters.countertool.service;
+package org.alfresco.counters.countertool.service;
 
 import org.alfresco.repo.module.AbstractModuleComponent;
 import org.alfresco.repo.security.authentication.AuthenticationUtil;

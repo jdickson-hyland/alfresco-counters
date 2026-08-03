@@ -2,9 +2,9 @@
 <webscript>
     <shortname>Create Counter</shortname>
     <description>Creates a new named counter</description>
-    <url>/hyland/counters</url>
+    <url>/alfresco/counters</url>
     <format default="json">extension</format>
     <authentication>admin</authentication>
     <transaction>required</transaction>
-    <family>Hyland Counter Tool</family>
+    <family>Alfresco Counter Tool</family>
 </webscript>

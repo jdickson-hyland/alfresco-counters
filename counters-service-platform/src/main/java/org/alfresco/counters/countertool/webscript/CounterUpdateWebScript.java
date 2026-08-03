@@ -1,8 +1,8 @@
-package com.hyland.alfresco.counters.countertool.webscript;
+package org.alfresco.counters.countertool.webscript;
 
-import com.hyland.alfresco.counters.countertool.model.CounterDefinition;
-import com.hyland.alfresco.counters.countertool.service.CounterNotFoundException;
-import com.hyland.alfresco.counters.countertool.service.CounterService;
+import org.alfresco.counters.countertool.model.CounterDefinition;
+import org.alfresco.counters.countertool.service.CounterNotFoundException;
+import org.alfresco.counters.countertool.service.CounterService;
 import org.json.JSONObject;
 import org.json.JSONTokener;
 import org.springframework.extensions.webscripts.AbstractWebScript;

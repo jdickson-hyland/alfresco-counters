@@ -1,11 +1,11 @@
-package com.hyland.alfresco.counters.countertool.model;
+package org.alfresco.counters.countertool.model;
 
 import org.alfresco.service.namespace.QName;
 
 public interface CounterModel {
 
-    String NAMESPACE   = "http://www.hyland.com/model/counter/1.0";
-    String LOCK_NAMESPACE = "http://www.hyland.com/lock/counter/1.0";
+    String NAMESPACE   = "http://www.alfresco.org/model/counter/1.0";
+    String LOCK_NAMESPACE = "http://www.alfresco.org/lock/counter/1.0";
     long   LOCK_TTL_MS = 5000L;
 
     String COUNTER_STORE_PATH = "/app:company_home/app:dictionary/cm:Counter_x0020_Store";

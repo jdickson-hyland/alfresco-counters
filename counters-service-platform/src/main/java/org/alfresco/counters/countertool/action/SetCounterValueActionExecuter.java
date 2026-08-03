@@ -1,6 +1,6 @@
-package com.hyland.alfresco.counters.countertool.action;
+package org.alfresco.counters.countertool.action;
 
-import com.hyland.alfresco.counters.countertool.service.CounterService;
+import org.alfresco.counters.countertool.service.CounterService;
 import org.alfresco.repo.action.executer.ActionExecuterAbstractBase;
 import org.alfresco.service.cmr.action.Action;
 import org.alfresco.service.cmr.action.ParameterDefinition;

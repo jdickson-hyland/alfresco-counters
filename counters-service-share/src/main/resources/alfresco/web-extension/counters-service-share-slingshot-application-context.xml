@@ -54,17 +54,17 @@
             <value>jar:*!/META-INF/share-config-custom-dev.xml</value>
             <value>classpath:alfresco/web-extension/smartfolders-amp-actions-config.xml</value>
             <!-- Module config — unique filename avoids conflict with Docker-mounted share-config-custom.xml -->
-            <value>classpath:alfresco/web-extension/share-config-alfresco-counters-share.xml</value>
+            <value>classpath:alfresco/web-extension/share-config-counters-service-share.xml</value>
          </list>
       </constructor-arg>
    </bean>
 
    <!-- Add module specific messages and labels -->
-   <bean id="com.hyland.alfresco.counters.alfresco-counters-share.resources"
+   <bean id="org.alfresco.counters.counters-service-share.resources"
          class="org.springframework.extensions.surf.util.ResourceBundleBootstrapComponent">
       <property name="resourceBundles">
          <list>
-            <value>alfresco.web-extension.messages.alfresco-counters-share</value>
+            <value>alfresco.web-extension.messages.counters-service-share</value>
          </list>
       </property>
    </bean>

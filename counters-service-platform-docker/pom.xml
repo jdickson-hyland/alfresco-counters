@@ -2,14 +2,14 @@
 <project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://maven.apache.org/POM/4.0.0"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <artifactId>alfresco-counters-platform-docker</artifactId>
-    <name>Alfresco Platform/Repository Docker Module</name>
+    <artifactId>counters-service-platform-docker</artifactId>
+    <name>Counters Service Platform/Repository Docker Module</name>
     <description>Platform/Repo Docker Module to generate the final Docker image</description>
     <packaging>jar</packaging>
 
     <parent>
-        <groupId>com.hyland</groupId>
-        <artifactId>alfresco-counters</artifactId>
+        <groupId>org.alfresco</groupId>
+        <artifactId>counters-service</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
 
@@ -18,13 +18,13 @@
 
     <dependencies>
         <dependency>
-            <groupId>com.hyland</groupId>
-            <artifactId>alfresco-counters-platform</artifactId>
+            <groupId>org.alfresco</groupId>
+            <artifactId>counters-service-platform</artifactId>
             <version>1.0.0-SNAPSHOT</version>
         </dependency>
         <dependency>
-            <groupId>com.hyland</groupId>
-            <artifactId>alfresco-counters-integration-tests</artifactId>
+            <groupId>org.alfresco</groupId>
+            <artifactId>counters-service-integration-tests</artifactId>
             <version>1.0.0-SNAPSHOT</version>
             <scope>test</scope>
             <classifier>tests</classifier>

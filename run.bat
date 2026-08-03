@@ -79,16 +79,16 @@ echo "Usage: %0 {build_start|start|stop|purge|tail|reload_share|reload_acs|build
 EXIT /B %ERRORLEVEL%
 
 :start
-    docker volume create alfresco-counters-acs-volume
-    docker volume create alfresco-counters-db-volume
-    docker volume create alfresco-counters-ass-volume
+    docker volume create counters-service-acs-volume
+    docker volume create counters-service-db-volume
+    docker volume create counters-service-ass-volume
     docker compose -f "%COMPOSE_FILE_PATH%" up --build -d
 EXIT /B 0
 :start_share
-    docker compose -f "%COMPOSE_FILE_PATH%" up --build -d alfresco-counters-share
+    docker compose -f "%COMPOSE_FILE_PATH%" up --build -d counters-service-share
 EXIT /B 0
 :start_acs
-    docker compose -f "%COMPOSE_FILE_PATH%" up --build -d alfresco-counters-acs
+    docker compose -f "%COMPOSE_FILE_PATH%" up --build -d counters-service-acs
 EXIT /B 0
 :down
     if exist "%COMPOSE_FILE_PATH%" (
@@ -99,14 +99,14 @@ EXIT /B 0
 	call %MVN_EXEC% clean package
 EXIT /B 0
 :build_share
-    docker compose -f "%COMPOSE_FILE_PATH%" kill alfresco-counters-share
-    docker compose -f "%COMPOSE_FILE_PATH%" rm -f alfresco-counters-share
-	call %MVN_EXEC% clean package -pl alfresco-counters-share,alfresco-counters-share-docker
+    docker compose -f "%COMPOSE_FILE_PATH%" kill counters-service-share
+    docker compose -f "%COMPOSE_FILE_PATH%" rm -f counters-service-share
+	call %MVN_EXEC% clean package -pl counters-service-share,counters-service-share-docker
 EXIT /B 0
 :build_acs
-    docker compose -f "%COMPOSE_FILE_PATH%" kill alfresco-counters-acs
-    docker compose -f "%COMPOSE_FILE_PATH%" rm -f alfresco-counters-acs
-	call %MVN_EXEC% clean package -pl alfresco-counters-integration-tests,alfresco-counters-platform,alfresco-counters-platform-docker
+    docker compose -f "%COMPOSE_FILE_PATH%" kill counters-service-acs
+    docker compose -f "%COMPOSE_FILE_PATH%" rm -f counters-service-acs
+	call %MVN_EXEC% clean package -pl counters-service-integration-tests,counters-service-platform,counters-service-platform-docker
 EXIT /B 0
 :tail
     docker compose -f "%COMPOSE_FILE_PATH%" logs -f
@@ -115,13 +115,13 @@ EXIT /B 0
     docker compose -f "%COMPOSE_FILE_PATH%" logs --tail="all"
 EXIT /B 0
 :prepare-test
-    call %MVN_EXEC% verify -DskipTests=true -pl alfresco-counters-platform,alfresco-counters-integration-tests,alfresco-counters-platform-docker
+    call %MVN_EXEC% verify -DskipTests=true -pl counters-service-platform,counters-service-integration-tests,counters-service-platform-docker
 EXIT /B 0
 :test
-    call %MVN_EXEC% verify -pl alfresco-counters-platform,alfresco-counters-integration-tests
+    call %MVN_EXEC% verify -pl counters-service-platform,counters-service-integration-tests
 EXIT /B 0
 :purge
-    docker volume rm -f alfresco-counters-acs-volume
-    docker volume rm -f alfresco-counters-db-volume
-    docker volume rm -f alfresco-counters-ass-volume
+    docker volume rm -f counters-service-acs-volume
+    docker volume rm -f counters-service-db-volume
+    docker volume rm -f counters-service-ass-volume
 EXIT /B 0

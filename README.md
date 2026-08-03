@@ -15,7 +15,7 @@ Built with Alfresco SDK 4.11.0 targeting Alfresco Community 25.x.
 - **Zero-padding** — pad the counter value to a fixed width (e.g. `00042`)
 - **Cluster-safe** — increments are serialised using Alfresco's `JobLockService`, preventing duplicates across nodes
 - **Rule Action** — apply any counter to any node property via a standard Alfresco Rule
-- **REST API** — full CRUD for counters at `/alfresco/s/hyland/counters`
+- **REST API** — full CRUD for counters at `/alfresco/s/alfresco/counters`
 - **Share Admin UI** — manage counters from Admin Tools → Counter Admin
 
 ### Template tokens
@@ -35,19 +35,19 @@ Built with Alfresco SDK 4.11.0 targeting Alfresco Community 25.x.
 ## Project structure
 
 ```text
-alfresco-counters/
-├── alfresco-counters-platform/          Platform JAR (repo tier)
-│   └── src/main/java/com/hyland/alfresco/counters/countertool/
+alfresco-counters-service/
+├── counters-service-platform/          Platform JAR (repo tier)
+│   └── src/main/java/org/alfresco/counters/countertool/
 │       ├── model/       CounterModel (QNames), CounterDefinition (POJO)
 │       ├── service/     CounterService, CounterServiceImpl, bootstrap component, exceptions
 │       ├── action/      SetCounterValueActionExecuter (Rule Action)
 │       └── webscript/   5 Java web script handlers (CRUD)
-├── alfresco-counters-share/             Share JAR (UI tier)
-│   └── .../site-webscripts/com/hyland/countertool/
+├── counters-service-share/             Share JAR (UI tier)
+│   └── .../site-webscripts/org/alfresco/countertool/
 │       └── counter-admin.get.*          Admin UI Surf web script
-├── alfresco-counters-platform-docker/   ACS Docker image
-├── alfresco-counters-share-docker/      Share Docker image
-├── alfresco-counters-integration-tests/
+├── counters-service-platform-docker/   ACS Docker image
+├── counters-service-share-docker/      Share Docker image
+├── counters-service-integration-tests/
 └── docker/docker-compose.yml
 ```
 
@@ -96,7 +96,7 @@ Default credentials: `admin` / `admin`
 
 ## REST API
 
-All endpoints require admin authentication. Base URL: `/alfresco/s/hyland/counters`
+All endpoints require admin authentication. Base URL: `/alfresco/s/alfresco/counters`
 
 | Method   | Path       | Description          |
 |----------|------------|----------------------|
@@ -110,7 +110,7 @@ All endpoints require admin authentication. Base URL: `/alfresco/s/hyland/counte
 
 ```bash
 curl -u admin:admin -X POST \
-  http://localhost:8080/alfresco/s/hyland/counters \
+  http://localhost:8080/alfresco/s/alfresco/counters \
   -H 'Content-Type: application/json' \
   -d '{"name":"invoice","formatTemplate":"INV-{YYYY}{MM}-{value}","padding":5,"increment":1,"startValue":0}'
 ```
@@ -134,7 +134,7 @@ Every document added to that folder will have the target property set to the nex
 
 ## Content model
 
-Namespace: `cntr` → `http://www.hyland.com/model/counter/1.0`
+Namespace: `cntr` → `http://www.alfresco.org/model/counter/1.0`
 
 Counter nodes are stored in **Company Home → Data Dictionary → Counter Store** and are created automatically on first startup.
 

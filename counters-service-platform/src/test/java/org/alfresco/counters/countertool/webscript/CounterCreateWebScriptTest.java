@@ -1,8 +1,8 @@
-package com.hyland.alfresco.counters.countertool.webscript;
+package org.alfresco.counters.countertool.webscript;
 
-import com.hyland.alfresco.counters.countertool.model.CounterDefinition;
-import com.hyland.alfresco.counters.countertool.service.CounterAlreadyExistsException;
-import com.hyland.alfresco.counters.countertool.service.CounterService;
+import org.alfresco.counters.countertool.model.CounterDefinition;
+import org.alfresco.counters.countertool.service.CounterAlreadyExistsException;
+import org.alfresco.counters.countertool.service.CounterService;
 import org.junit.Before;
 import org.junit.Test;
 import org.springframework.extensions.surf.util.Content;
@@ -18,7 +18,7 @@ import static org.mockito.Mockito.when;
 public class CounterCreateWebScriptTest extends BaseCounterWebScriptTest {
 
     private static final String DESCRIPTOR =
-        "alfresco/extension/templates/webscripts/hyland/counters/counters.post.desc.xml";
+        "alfresco/extension/templates/webscripts/alfresco/counters/counters.post.desc.xml";
 
     private CounterCreateWebScript webScript;
     private CounterService counterService;

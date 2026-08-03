@@ -6,7 +6,7 @@
 
     <!-- Counter service -->
     <bean id="counterService"
-          class="com.hyland.alfresco.counters.countertool.service.CounterServiceImpl">
+          class="org.alfresco.counters.countertool.service.CounterServiceImpl">
         <property name="nodeService"               ref="NodeService"/>
         <property name="retryingTransactionHelper" ref="retryingTransactionHelper"/>
         <property name="jobLockService"            ref="jobLockService"/>
@@ -14,9 +14,9 @@
 
     <!-- Bootstrap: creates Counter Store folder on first startup -->
     <bean id="counterBootstrapComponent"
-          class="com.hyland.alfresco.counters.countertool.service.CounterBootstrapComponent"
+          class="org.alfresco.counters.countertool.service.CounterBootstrapComponent"
           parent="module.baseComponent">
-        <property name="moduleId"          value="alfresco-counters-platform"/>
+        <property name="moduleId"          value="counters-service-platform"/>
         <property name="name"              value="CounterBootstrapComponent"/>
         <property name="description"       value="Creates the Counter Store folder in Data Dictionary"/>
         <property name="sinceVersion"      value="1.0"/>
@@ -26,7 +26,7 @@
 
     <!-- Rule action executer -->
     <bean id="set-counter-value"
-          class="com.hyland.alfresco.counters.countertool.action.SetCounterValueActionExecuter"
+          class="org.alfresco.counters.countertool.action.SetCounterValueActionExecuter"
           parent="action-executer">
         <property name="counterService"   ref="counterService"/>
         <property name="nodeService"      ref="NodeService"/>
@@ -34,32 +34,32 @@
     </bean>
 
     <!-- Web script beans -->
-    <bean id="webscript.hyland.counters.counters.get"
-          class="com.hyland.alfresco.counters.countertool.webscript.CountersListWebScript"
+    <bean id="webscript.alfresco.counters.counters.get"
+          class="org.alfresco.counters.countertool.webscript.CountersListWebScript"
           parent="webscript">
         <property name="counterService" ref="counterService"/>
     </bean>
 
-    <bean id="webscript.hyland.counters.counters.post"
-          class="com.hyland.alfresco.counters.countertool.webscript.CounterCreateWebScript"
+    <bean id="webscript.alfresco.counters.counters.post"
+          class="org.alfresco.counters.countertool.webscript.CounterCreateWebScript"
           parent="webscript">
         <property name="counterService" ref="counterService"/>
     </bean>
 
-    <bean id="webscript.hyland.counters.counter.get"
-          class="com.hyland.alfresco.counters.countertool.webscript.CounterGetWebScript"
+    <bean id="webscript.alfresco.counters.counter.get"
+          class="org.alfresco.counters.countertool.webscript.CounterGetWebScript"
           parent="webscript">
         <property name="counterService" ref="counterService"/>
     </bean>
 
-    <bean id="webscript.hyland.counters.counter.put"
-          class="com.hyland.alfresco.counters.countertool.webscript.CounterUpdateWebScript"
+    <bean id="webscript.alfresco.counters.counter.put"
+          class="org.alfresco.counters.countertool.webscript.CounterUpdateWebScript"
           parent="webscript">
         <property name="counterService" ref="counterService"/>
     </bean>
 
-    <bean id="webscript.hyland.counters.counter.delete"
-          class="com.hyland.alfresco.counters.countertool.webscript.CounterDeleteWebScript"
+    <bean id="webscript.alfresco.counters.counter.delete"
+          class="org.alfresco.counters.countertool.webscript.CounterDeleteWebScript"
           parent="webscript">
         <property name="counterService" ref="counterService"/>
     </bean>

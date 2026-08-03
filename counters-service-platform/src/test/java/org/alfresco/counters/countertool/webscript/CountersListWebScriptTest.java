@@ -1,6 +1,6 @@
-package com.hyland.alfresco.counters.countertool.webscript;
+package org.alfresco.counters.countertool.webscript;
 
-import com.hyland.alfresco.counters.countertool.service.CounterService;
+import org.alfresco.counters.countertool.service.CounterService;
 import org.junit.Before;
 import org.junit.Test;
 
@@ -14,7 +14,7 @@ import static org.mockito.Mockito.when;
 public class CountersListWebScriptTest extends BaseCounterWebScriptTest {
 
     private static final String DESCRIPTOR =
-        "alfresco/extension/templates/webscripts/hyland/counters/counters.get.desc.xml";
+        "alfresco/extension/templates/webscripts/alfresco/counters/counters.get.desc.xml";
 
     private CountersListWebScript webScript;
     private CounterService counterService;
