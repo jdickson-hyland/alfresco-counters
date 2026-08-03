@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>counters-service-platform-docker</artifactId>
     <name>Counters Service Platform/Repository Docker Module</name>
-    <description>Platform/Repo Docker Module to generate the final Docker image</description>
+    <description>Builds the custom Alfresco Content Services Docker image, baking in the counter platform JAR and integration-test JARs for local development and testing.</description>
     <packaging>jar</packaging>
 
     <parent>

@@ -5,7 +5,7 @@
     <artifactId>counters-service-share</artifactId>
     <name>Counters Service Share JAR Module</name>
     <packaging>jar</packaging>
-    <description>Share JAR Module (to be included in the share.war) - part of Counters Service</description>
+    <description>Share-tier UI extension JAR (deployed into share.war) providing the Counter Admin console page under Admin Tools for creating and managing counters.</description>
 
     <parent>
         <groupId>org.alfresco</groupId>

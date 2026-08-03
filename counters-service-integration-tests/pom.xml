@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>counters-service-integration-tests</artifactId>
     <name>Counters Service Integration Tests Module</name>
-    <description>Integration Tests module for in-container integration testing - part of Counters Service</description>
+    <description>In-container integration tests that exercise the CounterService, the rule action, and the counter REST API against a running Alfresco Content Services repository.</description>
     <packaging>jar</packaging> <!-- Note. this just runs Integration Tests, but it needs to be a JAR otherwise
                                             nothing is compiled (i.e. you cannot set it to pom) -->
 

@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>counters-service-platform</artifactId>
     <name>Counters Service Platform/Repository JAR Module</name>
-    <description>Platform/Repo JAR Module (to be included in the alfresco.war) - part of Counters Service</description>
+    <description>Repository-tier extension JAR (deployed into alfresco.war) providing the counter content model, the cluster-safe CounterService, the "Set Counter Value" rule action, and the counter CRUD REST API web scripts.</description>
     <packaging>jar</packaging>
 
     <parent>

@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>counters-service-share-docker</artifactId>
     <name>Counters Service Share Docker Module</name>
-    <description>Share Docker Module to generate the final Docker image</description>
+    <description>Builds the custom Alfresco Share Docker image, baking in the Counter Admin Share UI extension JAR.</description>
     <packaging>jar</packaging>
 
     <parent>
